@@ -1,0 +1,14 @@
+name: DeathBackup
+version: '1.0'
+main: pl.deathbackup.DeathBackup
+api-version: '1.21'
+description: Zapisuje ekwipunek przy smierci i pozwala go przywrocic
+commands:
+  backup:
+    description: Pokazuje smierci gracza i pozwala przywrocic ekwipunek
+    usage: /backup <nick>
+    permission: deathbackup.use
+permissions:
+  deathbackup.use:
+    description: Dostep do /backup
+    default: op
